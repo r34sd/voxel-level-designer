@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip show:*)",
+      "Bash(nul)",
+      "Bash(pip install:*)",
+      "Bash(python:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nAdd 3D Voxel Level Design Simulator\n\nA full-featured isometric voxel editor built with Python and Pygame featuring:\n- Real-time isometric 3D rendering with depth sorting\n- 12 block types and 8 entity types\n- Multi-layer editing (16 vertical layers)\n- Full undo/redo system\n- Camera controls (pan, zoom, rotate)\n- Save/Load/Export in JSON format\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")",
+      "Bash(gh auth status:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
